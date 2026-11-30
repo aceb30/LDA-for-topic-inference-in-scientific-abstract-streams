@@ -1,0 +1,95 @@
+# ==========================================
+# Entorno Virtual y Python
+# ==========================================
+LDAENV/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# ==========================================
+# Datasets, Checkpoints y Binarios Pesados
+# ==========================================
+*.parquet
+*.arrow
+*.feather
+*.csv
+*.tsv
+*.jsonl
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.bin
+*.h5
+*.hdf5
+data/
+datasets/
+checkpoints/
+
+# ==========================================
+# Outputs, Figuras y Logs
+# ==========================================
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.log
+outputs/
+results/
+logs/
+
+# !figures/
+# !figures/*.png
+
+# ==========================================
+# Jupyter Notebooks
+# ==========================================
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# ==========================================
+# Compilación C++ 
+# ==========================================
+*.o
+*.obj
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+build/
+
+# ==========================================
+# Archivos Auxiliares de LaTeX / Beamer
+# ==========================================
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.lot
+*.nav
+*.out
+*.snm
+*.toc
+*.vrb
+*.synctex.gz
+
+# *.pdf
+
+# ==========================================
+# Sistema Operativo y Editores (WSL / VS Code)
+# ==========================================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
